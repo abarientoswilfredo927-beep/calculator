@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Song Calculator</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <!-- =========================
+         CALCULATOR
+    ========================== -->
+
+    <div class="calculator">
+
+
+        <!-- TITLE -->
+
+        <div class="title">
+            CALCULATOR
+        </div>
+
+
+        <!-- DISPLAY -->
+
+        <div class="display">
+
+            <div id="displayText">
+                0
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             BUTTONS
+        ========================== -->
+
+        <div class="buttons">
+
+
+            <!-- ROW 1 -->
+
+            <button
+                class="function"
+                onclick="clearAll()">
+
+                AC
+
+            </button>
+
+
+            <button
+                class="function"
+                onclick="deleteLast()">
+
+                DEL
+
+            </button>
+
+
+            <button
+                class="function"
+                onclick="press('%')">
+
+                %
+
+            </button>
+
+
+            <button
+                class="operator"
+                onclick="press('/')">
+
+                ÷
+
+            </button>
+
+
+
+            <!-- ROW 2 -->
+
+            <button onclick="press('7')">
+                7
+            </button>
+
+            <button onclick="press('8')">
+                8
+            </button>
+
+            <button onclick="press('9')">
+                9
+            </button>
+
+            <button
+                class="operator"
+                onclick="press('*')">
+
+                ×
+
+            </button>
+
+
+
+            <!-- ROW 3 -->
+
+            <button onclick="press('4')">
+                4
+            </button>
+
+            <button onclick="press('5')">
+                5
+            </button>
+
+            <button onclick="press('6')">
+                6
+            </button>
+
+            <button
+                class="operator"
+                onclick="press('-')">
+
+                −
+
+            </button>
+
+
+
+            <!-- ROW 4 -->
+
+            <button onclick="press('1')">
+                1
+            </button>
+
+            <button onclick="press('2')">
+                2
+            </button>
+
+            <button onclick="press('3')">
+                3
+            </button>
+
+            <button
+                class="operator"
+                onclick="press('+')">
+
+                +
+
+            </button>
+
+
+
+            <!-- ROW 5 -->
+
+            <button onclick="press('0')">
+                0
+            </button>
+
+            <button onclick="press('.')">
+                .
+            </button>
+
+            <button
+                class="equals"
+                onclick="calculate()">
+
+                =
+
+            </button>
+
+
+        </div>
+
+
+        <!-- HINT -->
+
+        <p class="hint">
+            Try 2 + 2 =
+        </p>
+
+
+    </div>
+
+
+
+    <!-- =========================
+         AUDIO
+    ========================== -->
+
+    <audio id="song">
+
+        <source
+            src="The_Man_Who_Can_t_Be_Moved_-_The_Script(256k).mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
